@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family:
+    "IBM Plex Sans",
+    "Aptos",
+    system-ui,
+    sans-serif;
+  color: #09090b;
+  background: #fafafa;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
